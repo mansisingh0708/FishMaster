@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "881438887591",
+    "project_id": "fishmap-bf479",
+    "storage_bucket": "fishmap-bf479.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881438887591:android:663de5254930a38db5d582",
+        "android_client_info": {
+          "package_name": "com.example.firstvsflutr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCvx0ULT8B8-I7hvGHjIVAz_KqyWVxAyU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881438887591:android:c5fc13d9610af822b5d582",
+        "android_client_info": {
+          "package_name": "com.example.fishmaster"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCvx0ULT8B8-I7hvGHjIVAz_KqyWVxAyU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
